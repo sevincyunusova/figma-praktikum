@@ -1,0 +1,76 @@
+body {
+    width: 80%;
+    max-width: 1320px;
+    margin: 0 auto;
+    text-align: left;
+    font-family: "Roboto Slab", serif;
+}
+
+.container{
+    padding: 0 20px;
+}
+
+.row-2 {
+    display: flex;
+}
+
+.header-text {
+    margin-top: 71px;
+    /* margin-left: 120px; */
+    padding-left: 10%;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.main-text {
+    margin-top: 42px;
+    margin-left: 120px;
+    max-width: 54%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-photo {
+    margin-top: 60px;
+    margin-right: 150px;
+    width: 706px;
+    height: 204px;
+}
+
+.main-photo img {
+    max-width: 100%;
+    height: 100%;
+    max-width: 95%;
+}
+
+
+.footer{
+    display: flex;
+    margin-left: 480px;
+    position: relative;
+}
+
+.footer-photo {
+    margin-top: 50px;
+    margin-left: 115px;
+    max-width: 80%;
+}
+
+.footer-text-header {
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    gap: 25px;
+    position: absolute;
+    bottom: 180px;
+    max-width: 50%;
+}
+
+.footer-text-footer{
+    display: flex;
+    gap: 15px;
+    max-width: 70%;
+    position:relative ;
+    bottom: 135px;
+}
